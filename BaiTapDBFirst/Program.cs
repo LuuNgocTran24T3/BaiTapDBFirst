@@ -2,7 +2,7 @@ using BaiTapDBFirst.Models;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
-builder.Services.AddDbContext<DBFirstDemoContext>(options =>
+builder.Services.AddDbContext<DbfirstDemoContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 // Add services to the container.
