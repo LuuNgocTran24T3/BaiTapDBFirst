@@ -143,7 +143,6 @@ namespace BaiTapDBFirst.Controllers
             {
                 _context.Students.Remove(student);
             }
-
             await _context.SaveChangesAsync();
             return RedirectToAction(nameof(Index));
         }
